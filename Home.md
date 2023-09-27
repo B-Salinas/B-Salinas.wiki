@@ -3,3 +3,5 @@
 - [ ] Run Scripts on README.md
 - [ ] Dark Mode icons
 - [ ] Line break in GitHub Profile
+- [ ] Clean up files in repo (migrate to /other)
+- [ ] Change image paths in repo
