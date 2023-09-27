@@ -5,3 +5,4 @@
 - [ ] Line break in GitHub Profile
 - [ ] Clean up files in repo (migrate to /other)
 - [ ] Change image paths in repo
+- [ ] Add more to more.md (lol)
